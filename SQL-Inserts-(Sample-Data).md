@@ -1,8 +1,6 @@
-# Inserts
-
 The following SQL statements contain sample data to fill up the tables previously created.
 
-## Insert: Eventos
+# Eventos
 
 The following SQL statement inserts initial event data into the `Eventos` table. 
 Each event is defined with attributes such as ID, name, date, location, total capacity, and initial remaining capacity (`CapacidadeRestante`).
@@ -21,7 +19,7 @@ INSERT INTO Eventos (ID, Nome, Data, Local, Capacidade, CapacidadeRestante) VALU
 (10, 'Encontro Nacional de Tecnologia', '2024-12-05', 'Auditório C', 250, 250);
 ```
 
-## Insert: Funcionarios
+# Funcionarios
 
 The following SQL statement inserts initial employee data into the `Funcionarios` table. 
 Each employee is defined with attributes such as ID, name, position, and salary.
@@ -40,7 +38,7 @@ INSERT INTO Funcionarios (ID, Nome, Posição, Salário) VALUES
 (10, 'Bruno Martins', 'Consultor Educacional', 5200.00);
 ```
 
-## Insert: Inscricoes
+# Inscricoes
 
 The following SQL statement inserts initial registration data into the `Inscricoes` table. 
 Each registration links a participant (ParticipanteID) to an event (EventoID) along with the registration date (DataInscrição).
@@ -59,7 +57,7 @@ INSERT INTO Inscricoes (EventoID, ParticipanteID, DataInscrição) VALUES
 (9, 10, '2024-10-18');
 ```
 
-## Insert: Palestrantes
+# Palestrantes
 
 The following SQL statement inserts initial speaker data into the `Palestrantes` table. 
 Each speaker is defined with attributes such as ID, name, and specialization (Especialidade).
@@ -97,7 +95,7 @@ INSERT INTO Palestras (ID, EventoID, PalestranteID, Título, Horário) VALUES
 (10, 10, 10, 'Tecnologia e Educação', '2024-12-05 14:00:00');
 ```
 
-## Insert: PalestrasFuncionarios
+# PalestrasFuncionarios
 
 The following SQL statement inserts initial employee data into the `PalestrasFuncionarios` table.
 Each record links an employee (Funcionarios_ID) to a lecture (Palestras_ID).
@@ -116,7 +114,7 @@ INSERT INTO PalestrasFuncionarios (Palestras_ID, Funcionarios_ID) VALUES
 (10, 10);
 ```
 
-## Insert: Participantes
+# Participantes
 
 The following SQL statement inserts initial participant data into the `Participantes` table.
 Each participant is defined with attributes such as ID, name, email, and phone number (Telefone).
