@@ -25,7 +25,7 @@ The following SQL statement selects all events from the Eventos table.
 SELECT 'ID','Nome', 'Local', 'Data' FROM Eventos;
 ```
 
-# Query: EventosporLocal
+# EventosporLocal
 
 The following SQL statement selects events based on a specific location.
 Replace '?' with the name of the location.
