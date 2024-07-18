@@ -1,6 +1,4 @@
-# Triggers
-
-## Trigger: atualizar_capacidade_evento_insert
+# Trigger: atualizar_capacidade_evento_insert
 
 The following SQL statement drops the trigger if it already exists and creates a new trigger to update `CapacidadeRestante` after an insert in the `Inscricoes` table.
 
@@ -37,7 +35,7 @@ END //
 DELIMITER ;
 ```
 
-## Trigger: atualizar_capacidade_evento_delete
+# Trigger: atualizar_capacidade_evento_delete
 
 The following SQL statement drops the trigger if it already exists and creates a new trigger to update `CapacidadeRestante` after a delete in the `Inscricoes` table.
 
@@ -74,7 +72,7 @@ END //
 DELIMITER ;
 ```
 
-## Trigger: impedir_inscricao_lotada
+# Trigger: impedir_inscricao_lotada
 
 The following SQL statement drops the trigger if it already exists and creates a new trigger to prevent overbooking by checking the event capacity before inserting a new record in the `Inscricoes` table.
 
@@ -113,7 +111,7 @@ DELIMITER ;
 
 ```
 
-## Trigger: RemoverPalestra
+# Trigger: RemoverPalestra
 
 The following SQL statement drops the trigger if it already exists and creates a new trigger to remove associated records from the `PalestrasFuncionarios` table after deleting a record from the `Palestras` table.
 
