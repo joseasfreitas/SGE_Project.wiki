@@ -1,4 +1,4 @@
-# Function: calcular_capacidade_restante
+# calcular_capacidade_restante
 
 This SQL function `calcular_capacidade_restante` calculates the remaining capacity of an event based on its total capacity and the number of registrations.
 
