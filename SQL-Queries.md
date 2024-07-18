@@ -1,6 +1,4 @@
-# Queries
-
-## Query: CapacidadeRestante
+# CapacidadeRestante
 
 The following SQL statement selects the event capacity remaining for a specific event ID.
 Replace `'?'` with the desired `EventoID`.
@@ -19,7 +17,7 @@ WHERE
     e.ID = '?'; 
 ```
 
-## Query: Eventos
+## Eventos
 
 The following SQL statement selects all events from the Eventos table.
 
@@ -38,7 +36,7 @@ FROM Eventos
 WHERE Local = '?'; 
 ```
 
-## Query: FuncionarioemEvento
+## FuncionarioemEvento
 
 The following SQL statement selects the lectures, associated employees and shows which event they are associated.
 Uncomment and replace the ? with the ID of the employee or event for a more specific query.
@@ -60,7 +58,7 @@ ORDER BY
     e.ID, p.ID, f.ID;
 ```
 
-## Query: Palestrantes
+## Palestrantes
 
 The following SQL statement selects the speakers for a specific event ID. Replace '?' with the desired EventoID.
 
@@ -83,7 +81,7 @@ ORDER BY
     b.Nome;
 ```
 
-## Query: Participantes
+## Participantes
 
 The following SQL statement selects participants for each event.
 
