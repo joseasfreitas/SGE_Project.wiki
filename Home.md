@@ -24,7 +24,7 @@ Here is the diagram of the database:
 To start using the SGE project, follow these steps:
 
 1. **Clone the Repository:**
-   - Clone this repository to your local machine using `git clone <repository-url>`.
+   - Clone this repository to your local machine using `git clone https://github.com/joseasfreitas/SGE.git`.
 
 2. **Database Setup:**
    - Use `Database.sql` inside the `Database` folder for schema and table creation.
