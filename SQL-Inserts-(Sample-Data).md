@@ -80,7 +80,7 @@ INSERT INTO Palestrantes (ID, Nome, Especialidade) VALUES
 (10, 'Marcos Oliveira', 'Inovação');
 ```
 
-## Insert: Palestras
+# Palestras
 
 The following SQL statement inserts initial talk data into the `Palestras` table.
 Each lecture is linked to an event (EventoID) and a speaker (PalestranteID), with attributes such as ID, title (Título), and schedule (Horário).
