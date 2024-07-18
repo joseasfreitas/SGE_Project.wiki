@@ -1,6 +1,4 @@
-# Procedures
-
-## Procedure: atualizar_participante
+# atualizar_participante
 
 The following SQL statement drops the `atualizar_participante` procedure if it exists and then creates a new one. 
 This stored procedure updates a participant's information in the `Participantes` table based on the provided participant ID (`p_ParticipanteID`), name (`p_Nome`), email (`p_Email`), and phone number (`p_Telefone`).
@@ -43,7 +41,7 @@ END //
 DELIMITER ;
 ```
 
-## Procedure: calcular_total_participantes
+# calcular_total_participantes
 
 The following SQL statement drops the `calcular_total_participantes` procedure if it exists and then creates a new one.
 This stored procedure calculates the total number of participants for a given event or for all events if EventoID = NULL is provided.
@@ -89,7 +87,7 @@ DELIMITER ;
 
 ```
 
-## Procedure: gerar_relatorio_eventos
+# gerar_relatorio_eventos
 
 The following SQL statement drops the `gerar_relatorio_eventos` procedure if it exists and then creates a new one. 
 This stored procedure generates a report of events and the number of participants for each event within a specified date range.
@@ -136,7 +134,7 @@ END //
 DELIMITER ;
 ```
 
-## Procedure: registrar_inscricao
+# registrar_inscricao
 
 The following SQL statement drops the `registrar_inscricao` procedure if it exists and then creates a new one. 
 This stored procedure registers a participant for an event, checking for available capacity and ensuring the participant is not already registered.
