@@ -31,6 +31,7 @@ To start using the SGE project, follow these steps:
    - For a complete setup including triggers and sample data, use `DatabaseComplete.sql`.
 
 3. **Visual Model (MySQL Workbench):**
+   - This step is optional.
    - Open `Database.mwb` in MySQL Workbench to visualize the database schema.
 
 4. **Running Scripts:**
